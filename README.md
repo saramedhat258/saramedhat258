@@ -22,7 +22,7 @@
 
 <br/>
 
-## 🙋‍♀️ About Me
+## About Me
 
 I build responsive, user-friendly web experiences with **React** and **Next.js**, and I'm growing my backend skills to understand how complete applications work, **from the interface all the way to the server**.
 
@@ -36,95 +36,64 @@ I build responsive, user-friendly web experiences with **React** and **Next.js**
 
 <br/>
 
-## 🧰 Tech Stack
+## Tech Stack
 
-<div align="center">
+### Frontend
 
-### 🎨 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" title="HTML5" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" title="CSS3" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux Toolkit" title="Redux Toolkit" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" /><br/><sub><b>HTML5</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" /><br/><sub><b>CSS3</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /><br/><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /><br/><sub><b>TypeScript</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" /><br/><sub><b>React</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" /><br/><sub><b>Next.js</b></sub></td>
-  </tr>
-</table>
+### Styling & UI
 
-### 💅 Styling & UI
+<p>
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap" title="Bootstrap" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=sass" width="48" height="48" alt="Sass" title="Sass" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mui" width="48" height="48" alt="MUI" title="MUI" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/shadcnui.svg" width="48" height="48" alt="shadcn/ui" title="shadcn/ui" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind" /><br/><sub><b>Tailwind</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap" /><br/><sub><b>Bootstrap</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=sass" width="48" height="48" alt="Sass" /><br/><sub><b>Sass</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mui" width="48" height="48" alt="MUI" /><br/><sub><b>MUI</b></sub></td>
-    <td align="center" width="96"><img src="assets/icons/shadcnui.svg" width="48" height="48" alt="shadcn/ui" /><br/><sub><b>shadcn/ui</b></sub></td>
-    <td align="center" width="96"><img src="assets/icons/framer.svg" width="48" height="48" alt="Framer Motion" /><br/><sub><b>Framer Motion</b></sub></td>
-  </tr>
-</table>
+### Backend & Database
 
-### 🔄 State & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" title="Express" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="NestJS" title="NestJS" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/rest.svg" width="48" height="48" alt="REST APIs" title="REST APIs" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux Toolkit" /><br/><sub><b>Redux Toolkit</b></sub></td>
-    <td align="center" width="96"><img src="assets/icons/reactquery.svg" width="48" height="48" alt="React Query" /><br/><sub><b>React Query</b></sub></td>
-  </tr>
-</table>
+### Tools
 
-### ⚙️ Backend
-
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" /><br/><sub><b>Node.js</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" /><br/><sub><b>Express</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="NestJS" /><br/><sub><b>NestJS</b></sub></td>
-    <td align="center" width="96"><img src="assets/icons/rest.svg" width="48" height="48" alt="REST APIs" /><br/><sub><b>REST APIs</b></sub></td>
-  </tr>
-</table>
-
-### 🗄️ Database
-
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" /><br/><sub><b>MongoDB</b></sub></td>
-    <td align="center" width="96"><img src="assets/icons/mongoose.svg" width="48" height="48" alt="Mongoose" /><br/><sub><b>Mongoose</b></sub></td>
-  </tr>
-</table>
-
-### 🛠️ Tools
-
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br/><sub><b>Git</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /><br/><sub><b>GitHub</b></sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" /><br/><sub><b>Figma</b></sub></td>
-    <td align="center" width="96"><img src="assets/icons/cursor.svg" width="48" height="48" alt="Cursor" /><br/><sub><b>Cursor</b></sub></td>
-  </tr>
-</table>
-
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</p>
 
 <br/>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
-<div align="center">
-
-<!-- ⚠️ Replace YOUR_USERNAME (3 places) with your exact GitHub username -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=saramedhat258&show_icons=true&bg_color=0d1117&title_color=2dd4a7&icon_color=2dd4a7&text_color=c9d1d9&border_color=095543&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saramedhat258&layout=compact&bg_color=0d1117&title_color=2dd4a7&text_color=c9d1d9&border_color=095543" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=saramedhat258&background=0d1117&stroke=095543&ring=2dd4a7&fire=2dd4a7&currStreakLabel=2dd4a7&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border=095543" alt="Streak stats" />
-
-</div>
+<p>
+  <img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="600" alt="Profile details" />
+</p>
+<p>
+  
+  <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="296" alt="Top languages by commits" />
+  <img src="profile-summary-card-output/github_dark/3-stats.svg" width="296" alt="GitHub stats" />
+</p>
 
 <br/>
 
-## 🌟 Beyond Coding
+## Beyond Coding
 
 - 🏆 Won a **university project competition** with a Unity game
 - 🤝 Volunteered with **IEEE**
@@ -145,7 +114,7 @@ I'm open to **Junior Frontend Developer** and **Frontend-focused Full-Stack Deve
 <br/>
 
 **Thanks for visiting my profile!**
-*Always learning. Always building.* 🚀
+*<p>Always learning. Always building.</p>*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4a7,100:095543&height=120&section=footer" alt="footer" />
 
