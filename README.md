@@ -1,105 +1,152 @@
-::: {align="center"}
-# Hi, I'm Sara Medhat 👋
+<!-- ═══════════════ HEADER BANNER ═══════════════ -->
+<div align="center">
 
-### Fullstack Developer - Frontend-Focus \| Computer Science Graduate
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:095543,100:2dd4a7&height=220&section=header&text=Sara%20Medhat&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20Developer%20%C2%B7%20Frontend%20Focus&descSize=20&descAlignY=60&animation=fadeIn" alt="Sara Medhat banner" />
 
-I build responsive, user-friendly web experiences with **React** and
-**Next.js**.\
-I also have a growing interest in backend development and enjoy
-understanding how complete web applications work --- from the interface
-to the server.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=095543&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Sara+%F0%9F%91%8B;I+build+responsive%2C+user-friendly+web+apps;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Frontend+first%2C+full-stack+curious+%F0%9F%9A%80" alt="Typing animation" />
+</a>
+
+<br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-095543?style=for-the-badge&logo=vercel&logoColor=white)](https://sara-portfolio-three.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sara-medhat-bayoumi/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sara2003me@gmail.com)
-:::
 
-------------------------------------------------------------------------
+<br/>
+
+![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2_Open_to_work-Junior_Frontend_%7C_Frontend--focused_Full--Stack-095543?style=flat-square)
+![Location](https://img.shields.io/badge/%F0%9F%93%8D_Egypt-555?style=flat-square)
+
+</div>
+
+<br/>
 
 ## 🙋‍♀️ About Me
 
--   🎓 **Bioinformatics Graduate** from the Faculty of Computers and
-    Information Science, Mansoura University (2021--2025).
--   🏅 Graduated with a **GPA of 3.61/4.0** and ranked **4th in my
-    department**.
--   💻 Completed a **Information Technology Institute (ITI)
-6-Month Intensive Training Program (ITP) Internship
-MEARN Full-Stack Web Development Track**.
--   🌱 Focused on building a strong foundation in frontend engineering
-    while expanding my backend and software engineering knowledge.
--   🤝 I enjoy learning, solving problems, collaborating with others,
-    and turning ideas into practical products.
+I build responsive, user-friendly web experiences with **React** and **Next.js**, and I'm growing my backend skills to understand how complete applications work, **from the interface all the way to the server**.
+
+|  |  |
+|---|---|
+| 🎓 **Education** | Bioinformatics, Faculty of Computers & Information Science, **Mansoura University** (2021–2025) |
+| 🏅 **Achievement** | GPA **3.61 / 4.0**, ranked **4th** in my department |
+| 💻 **Training** | **ITI** Intensive Training Program (ITP), **MEARN Full-Stack** Web Development Track |
+| 🌱 **Focus** | Strong frontend foundations while expanding backend and software engineering knowledge |
+| 🤝 **I enjoy** | Learning, problem solving, collaborating, and turning ideas into practical products |
+
+<br/>
 
 ## 🧰 Tech Stack
 
-### Frontend Development
+<div align="center">
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />`{=html}
-`<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />`{=html}
-`<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />`{=html}
-```{=html}
-</p>
-```
-### Backend & Database
+### 🎨 Frontend
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />`{=html}
-```{=html}
-</p>
-```
-### Tools & Other Skills
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" /><br/><sub><b>HTML5</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" /><br/><sub><b>CSS3</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /><br/><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /><br/><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" /><br/><sub><b>React</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" /><br/><sub><b>Next.js</b></sub></td>
+  </tr>
+</table>
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo= fastapi&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />`{=html}
-```{=html}
-</p>
-```
+### 💅 Styling & UI
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind" /><br/><sub><b>Tailwind</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap" /><br/><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=sass" width="48" height="48" alt="Sass" /><br/><sub><b>Sass</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mui" width="48" height="48" alt="MUI" /><br/><sub><b>MUI</b></sub></td>
+    <td align="center" width="96"><img src="assets/icons/shadcnui.svg" width="48" height="48" alt="shadcn/ui" /><br/><sub><b>shadcn/ui</b></sub></td>
+    <td align="center" width="96"><img src="assets/icons/framer.svg" width="48" height="48" alt="Framer Motion" /><br/><sub><b>Framer Motion</b></sub></td>
+  </tr>
+</table>
+
+### 🔄 State & Data
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux Toolkit" /><br/><sub><b>Redux Toolkit</b></sub></td>
+    <td align="center" width="96"><img src="assets/icons/reactquery.svg" width="48" height="48" alt="React Query" /><br/><sub><b>React Query</b></sub></td>
+  </tr>
+</table>
+
+### ⚙️ Backend
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" /><br/><sub><b>Node.js</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" /><br/><sub><b>Express</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="NestJS" /><br/><sub><b>NestJS</b></sub></td>
+    <td align="center" width="96"><img src="assets/icons/rest.svg" width="48" height="48" alt="REST APIs" /><br/><sub><b>REST APIs</b></sub></td>
+  </tr>
+</table>
+
+### 🗄️ Database
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" /><br/><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="96"><img src="assets/icons/mongoose.svg" width="48" height="48" alt="Mongoose" /><br/><sub><b>Mongoose</b></sub></td>
+  </tr>
+</table>
+
+### 🛠️ Tools
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" /><br/><sub><b>Figma</b></sub></td>
+    <td align="center" width="96"><img src="assets/icons/cursor.svg" width="48" height="48" alt="Cursor" /><br/><sub><b>Cursor</b></sub></td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<!-- ⚠️ Replace YOUR_USERNAME (3 places) with your exact GitHub username -->
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=saramedhat258&show_icons=true&bg_color=0d1117&title_color=2dd4a7&icon_color=2dd4a7&text_color=c9d1d9&border_color=095543&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saramedhat258&layout=compact&bg_color=0d1117&title_color=2dd4a7&text_color=c9d1d9&border_color=095543" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=saramedhat258&background=0d1117&stroke=095543&ring=2dd4a7&fire=2dd4a7&currStreakLabel=2dd4a7&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border=095543" alt="Streak stats" />
+
+</div>
+
+<br/>
 
 ## 🌟 Beyond Coding
 
--   🏆 Won a university project competition for a Unity game project.
--   🤝 Participated as an IEEE volunteer.
--   📚 Interested in continuous learning, problem solving, clean code,
-    and building a solid software engineering foundation.
+- 🏆 Won a **university project competition** with a Unity game
+- 🤝 Volunteered with **IEEE**
+- 📚 Passionate about continuous learning, clean code, and a solid software engineering foundation
+
+<br/>
 
 ## 📫 Let's Connect
 
-I'm open to **Junior Frontend Developer** and **Frontend-focused
-Full-Stack Developer** opportunities, collaborations, and projects where
-I can learn, contribute, and grow with a team.
+I'm open to **Junior Frontend Developer** and **Frontend-focused Full-Stack Developer** opportunities, as well as collaborations and projects where I can learn, contribute, and grow with a team.
 
--   LinkedIn: [YOUR_LINKEDIN_URL](https://www.linkedin.com/in/sara-medhat-bayoumi/)
--   Portfolio: [YOUR_PORTFOLIO_URL](https://sara-portfolio-three.vercel.app/)
--   Email: <YOUR_EMAIL>
+<div align="center">
 
-------------------------------------------------------------------------
+| 💼 LinkedIn | 🌐 Portfolio | 📧 Email |
+|:---:|:---:|:---:|
+| [Sara Medhat Bayoumi](https://www.linkedin.com/in/sara-medhat-bayoumi/) | [sara-portfolio-three.vercel.app](https://sara-portfolio-three.vercel.app/) | [sara2003me@gmail.com](mailto:sara2003me@gmail.com) |
 
-::: {align="center"}
-**Thanks for visiting my profile!**\
-*Always learning. Always building. 🚀*
-:::
+<br/>
+
+**Thanks for visiting my profile!**
+*Always learning. Always building.* 🚀
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4a7,100:095543&height=120&section=footer" alt="footer" />
+
+</div>
